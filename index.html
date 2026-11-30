@@ -5,10 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Furkan Mutlu | Alternance data</title>
 <meta name="description" content="Portfolio de Furkan Mutlu : alternance en data engineering, data analyse ou BI. Projets Python, SQL, dbt et Power BI.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Furkan Mutlu | Alternance data">
+<meta property="og:description" content="Portfolio de Furkan Mutlu : alternance en data engineering, data analyse ou BI. Projets Python, SQL, dbt et Power BI.">
+<meta property="og:url" content="https://furkanmutlu.dev/">
+<meta property="og:image" content="https://furkanmutlu.dev/images/carburants.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
@@ -52,11 +60,11 @@
     <div class="pipe-head"><b>Prix des carburants en France</b>, mon pipeline mis à jour chaque jour</div>
     <ol class="steps">
       <li class="step"><span class="dot"></span><div><span class="tool">Collecte en Python</span><span class="what">API publique de l'État</span></div><span class="num">9&nbsp;800 stations</span></li>
-      <li class="step"><span class="dot"></span><div><span class="tool">PostgreSQL</span><span class="what">Stockage de l'historique</span></div><span class="num">30&nbsp;000 prix/jour</span></li>
+      <li class="step"><span class="dot"></span><div><span class="tool">PostgreSQL</span><span class="what">Stockage de l'historique</span></div><span class="num">31&nbsp;000 prix/jour</span></li>
       <li class="step"><span class="dot"></span><div><span class="tool">dbt</span><span class="what">Transformations et contrôles</span></div><span class="num">18 tests</span></li>
       <li class="step"><span class="dot"></span><div><span class="tool">FastAPI et Power BI</span><span class="what">API et tableau de bord</span></div><span class="num">Docker, CI</span></li>
     </ol>
-    <div class="pipe-foot"><span>Automatisé avec GitHub Actions</span><a href="https://github.com/Furkan-Mtl/fuel-prices-france" target="_blank" rel="noopener">Voir le code</a></div>
+    <div class="pipe-foot"><span>Automatisé avec GitHub Actions</span><a href="projets/carburants.html">Voir le détail</a></div>
   </aside>
 </header>
 
@@ -71,7 +79,7 @@
         <h3><a href="projets/carburants.html">Prix des carburants en France, de l'API au tableau de bord</a></h3>
         <p>Un pipeline complet qui suit chaque jour le prix des carburants dans toutes les stations de France.</p>
         <ul>
-          <li>Collecte automatique quotidienne : 9&nbsp;800 stations, 30&nbsp;000 prix par jour</li>
+          <li>Collecte automatique quotidienne : 9&nbsp;800 stations, 31&nbsp;000 prix par jour</li>
           <li>Stockage PostgreSQL, transformations dbt et 18 tests de qualité des données</li>
           <li>API REST FastAPI, tableau de bord Power BI, Docker et CI avec GitHub Actions</li>
         </ul>
@@ -85,7 +93,7 @@
         <img class="shot" src="images/performance.png" alt="Tableau de bord Power BI de performance commerciale">
         <div class="meta">BI et analyse, 2026</div>
         <h3><a href="projets/performance.html">Tableau de bord de performance commerciale</a></h3>
-        <p>Le pilotage d'une activité de vente directe : 40 vendeurs, 5 équipes et 13&nbsp;000 ventes, sur des données synthétiques réalistes.</p>
+        <p>Le pilotage d'une activité de vente directe : 40 vendeurs, 5 équipes et plus de 13&nbsp;000 ventes, sur des données synthétiques réalistes.</p>
         <ul>
           <li>Chiffre d'affaires comparé aux objectifs, mois par mois</li>
           <li>Taux d'atteinte par équipe et calcul des primes en DAX</li>
@@ -186,6 +194,6 @@
   <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
 </footer>
 
-<script src="theme.js"></script>
+<script src="theme.js?v=3"></script>
 </body>
 </html>
