@@ -111,9 +111,11 @@ h3{font-size:20px;line-height:1.3;letter-spacing:-.01em}
 .stack span{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--accent);background:var(--soft);padding:2px 8px;border-radius:5px}
 .more{font-weight:600;text-decoration:none}
 .more:hover{text-decoration:underline}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px;margin-top:24px}
 .duo .proj{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 18px 22px}
 .duo .shot{aspect-ratio:16/9;margin-bottom:18px}
+.duo .proj{display:flex;flex-direction:column}
+.duo .more{margin-top:auto}
 
 /* Parcours */
 .timeline{position:relative;padding-left:28px}
@@ -157,7 +159,7 @@ footer a{color:var(--muted)}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#"><img src="images/photo.png" alt="">Furkan Mutlu</a>
+    <a class="brand" href="#">Furkan Mutlu</a>
     <div class="right">
       <ul>
         <li><a href="#projets">Projets</a></li>
@@ -205,7 +207,7 @@ footer a{color:var(--muted)}
 
 <section id="projets">
   <div class="wrap">
-    <div class="sec-head"><h2>Projets</h2><p>Trois projets complets, avec le code, les données et la démarche sur GitHub.</p></div>
+    <div class="sec-head"><h2>Projets</h2><p>Quatre projets complets, avec le code, les données et la démarche sur GitHub.</p></div>
 
     <article class="feature proj">
       <img class="shot" src="images/carburants.png" alt="Tableau de bord Power BI des prix des carburants en France">
@@ -250,6 +252,19 @@ footer a{color:var(--muted)}
         <div class="stack"><span>Python</span><span>Pandas</span><span>Excel</span></div>
         <a class="more" href="https://github.com/Furkan-Mtl/tgv-punctuality-france" target="_blank" rel="noopener">Voir le projet sur GitHub</a>
       </article>
+      <article class="proj">
+        <img class="shot" src="images/coupe-du-monde.png" alt="Tableau de bord Grafana sur l'histoire de la Coupe du monde">
+        <div class="meta">Projet d'équipe à l'IUT</div>
+        <h3>Coupe du monde de football de 1930 à 2022</h3>
+        <p>Comment la Coupe du monde a évolué en 22 éditions : buts, champions, meilleurs buteurs et affluence.</p>
+        <ul>
+          <li>Choix des jeux de données et définition des 9 KPI</li>
+          <li>Nettoyage et jointures dans Dataiku, noms de pays harmonisés</li>
+          <li>Tableau de bord Grafana avec un filtre par édition</li>
+        </ul>
+        <div class="stack"><span>Dataiku</span><span>MySQL</span><span>Grafana</span></div>
+        <a class="more" href="https://github.com/Furkan-Mtl/world-cup-analysis" target="_blank" rel="noopener">Voir le projet sur GitHub</a>
+      </article>
     </div>
   </div>
 </section>
@@ -259,10 +274,10 @@ footer a{color:var(--muted)}
     <div class="sec-head"><h2>Compétences</h2><p>Rangées comme les étapes d'un projet data, de la source jusqu'à la décision.</p></div>
     <div class="skills">
       <div class="skill"><h3>Collecter<span class="hint">Récupérer la donnée</span></h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">API REST</span><span class="tag">SQL</span></div></div>
-      <div class="skill"><h3>Stocker<span class="hint">Bases de données</span></h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">Modélisation en étoile</span></div></div>
-      <div class="skill"><h3>Transformer et fiabiliser<span class="hint">Qualité des données</span></h3><div class="tags"><span class="tag">dbt</span><span class="tag">Tests automatisés</span><span class="tag">pytest</span></div></div>
-      <div class="skill"><h3>Restituer<span class="hint">Analyse et BI</span></h3><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Excel</span><span class="tag">KPI</span><span class="tag">FastAPI</span><span class="tag">R</span></div></div>
-      <div class="skill"><h3>Industrialiser<span class="hint">Mise en production</span></h3><div class="tags"><span class="tag">Docker</span><span class="tag">Docker Compose</span><span class="tag">GitHub Actions</span><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">AWS Academy</span></div></div>
+      <div class="skill"><h3>Stocker<span class="hint">Bases de données</span></h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Modélisation en étoile</span></div></div>
+      <div class="skill"><h3>Transformer et fiabiliser<span class="hint">Qualité des données</span></h3><div class="tags"><span class="tag">dbt</span><span class="tag">Tests automatisés</span><span class="tag">pytest</span><span class="tag">Dataiku</span></div></div>
+      <div class="skill"><h3>Restituer<span class="hint">Analyse et BI</span></h3><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Excel avancé</span><span class="tag">KPI</span><span class="tag">Grafana</span><span class="tag">FastAPI</span><span class="tag">R</span></div></div>
+      <div class="skill"><h3>Industrialiser<span class="hint">Mise en production</span></h3><div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">AWS Academy</span></div></div>
       <div class="skill"><h3>Développer<span class="hint">Et travailler en équipe</span></h3><div class="tags"><span class="tag">C#</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Scrum</span></div></div>
     </div>
   </div>
