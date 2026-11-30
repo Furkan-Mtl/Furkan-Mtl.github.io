@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coupe du monde de football | Furkan Mutlu</title>
+<meta name="description" content="Projet d'équipe à l'IUT d'Amiens : analyse historique de la Coupe du monde de 1930 à 2022 avec Dataiku, MySQL et Grafana, autour de 9 KPI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">Furkan Mutlu</a>
+    <div class="right">
+      <ul>
+        <li><a href="../#projets">Projets</a></li>
+        <li><a href="../#competences">Compétences</a></li>
+        <li><a href="../#parcours">Parcours</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+      <button class="theme" id="theme" type="button" aria-label="Changer le thème clair ou sombre" title="Mode nuit">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap p-hero">
+  <a class="crumb" href="../#projets">&larr; Tous les projets</a>
+  <div class="meta">Projet d'équipe, BUT Informatique, IUT d'Amiens</div>
+  <h1>Coupe du monde de football de 1930 à 2022</h1>
+  <p class="lead">Comment la Coupe du monde a-t-elle évolué en 22 éditions ? Un projet d'équipe à l'IUT d'Amiens : préparation des données dans Dataiku et tableau de bord Grafana construit autour de 9 indicateurs.</p>
+  <div class="stack"><span>Dataiku</span><span>MySQL</span><span>Grafana</span><span>KPI</span></div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Furkan-Mtl/world-cup-analysis" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Voir le code sur GitHub</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts"><div class="fact"><b>22</b><span>éditions de 1930 à 2022</span></div><div class="fact"><b>4</b><span>jeux de données joints</span></div><div class="fact"><b>9</b><span>KPI définis</span></div><div class="fact"><b>1</b><span>filtre par édition</span></div></div>
+  <figure class="p-shot"><img src="../images/coupe-du-monde.png" alt="Tableau de bord Grafana sur l'histoire de la Coupe du monde"><figcaption>Tableau de bord Grafana : indicateurs de l'édition choisie (champion, meilleur buteur, buts par équipe).</figcaption></figure>
+</div>
+
+<div class="wrap p-body">
+  <aside class="toc"><p>Sur cette page</p><ol><li><a href="#question">La question métier</a></li><li><a href="#role">Mon rôle dans l'équipe</a></li><li><a href="#donnees">Les données</a></li><li><a href="#demarche">La démarche</a></li><li><a href="#kpi">Les 9 KPI et ce qu'ils montrent</a></li><li><a href="#suite">Limites et prochaines étapes</a></li></ol></aside>
+  <article class="prose"><section id="question"><h2>La question métier</h2><p class="note">Quels indicateurs expliquent le mieux l'évolution de la Coupe du monde, ses temps forts et l'intérêt croissant qu'elle suscite au fil des éditions ?</p></section><section id="role"><h2>Mon rôle dans l'équipe</h2><p>C'était un projet d'équipe. Ce que j'ai fait personnellement :</p><ul><li><strong>choisi les jeux de données</strong> et vérifié qu'ils permettaient de répondre à la question ;</li><li><strong>défini les 9 KPI</strong> ;</li><li><strong>nettoyé les données</strong> dans Dataiku (valeurs manquantes, noms de pays harmonisés) ;</li><li><strong>construit les jointures</strong> entre les jeux de données dans Dataiku ;</li><li><strong>construit une partie du tableau de bord Grafana</strong> et mené le choix des visualisations.</li></ul></section><section id="donnees"><h2>Les données</h2><p>Des jeux de données publics de Kaggle couvrant les 22 éditions, de 1930 à 2022 :</p><div class="tbl"><table><thead><tr><th>Jeu de données</th><th>Contenu</th></tr></thead><tbody><tr><td>Joueurs</td><td>Buteurs par édition</td></tr><tr><td>Équipes</td><td>Nations participantes, vainqueurs</td></tr><tr><td>Matchs</td><td>Résultats et buts par match</td></tr><tr><td>Affluence</td><td>Spectateurs par match et par édition</td></tr></tbody></table></div></section><section id="demarche"><h2>La démarche</h2><ol><li><strong>Collecte</strong> : sélection des jeux de données Kaggle capables de répondre à la question.</li><li><strong>Nettoyage dans Dataiku</strong> : traitement des valeurs manquantes et harmonisation des noms obsolètes. Par exemple, la RFA et la RDA ont été regroupées sous « Allemagne » pour que les résultats historiques soient comparables.</li><li><strong>Jointures dans Dataiku</strong> : regroupement des jeux de données dans une seule table d'analyse (buts, affluence, résultats, équipes).</li><li><strong>Tableau de bord dans Grafana</strong> : export de la table et construction d'un tableau de bord autour de 9 KPI, avec un filtre par édition.</li></ol></section><section id="kpi"><h2>Les 9 KPI et ce qu'ils montrent</h2><div class="tbl"><table><thead><tr><th>KPI</th><th>Ce que montrent les données</th></tr></thead><tbody><tr><td>Nombre d'éditions</td><td>22 éditions depuis 1930, malgré l'interruption de la Seconde Guerre mondiale</td></tr><tr><td>Champion par édition</td><td>Quelques nations dominent : le Brésil gagne en 1958, 1962, 1970, 1994 et 2002</td></tr><tr><td>Meilleur buteur par édition</td><td>Just Fontaine détient toujours le record avec 13 buts en 1958</td></tr><tr><td>Titres par pays</td><td>Le Brésil est en tête avec 5 titres, devant l'Allemagne et l'Italie avec 4 chacune</td></tr><tr><td>Buts par équipe et par édition</td><td>En 1930, l'Argentine (18 buts) et l'Uruguay (15) étaient de loin les équipes les plus offensives</td></tr><tr><td>Moyenne de buts par match</td><td>Plus de 4 buts par match aux premières éditions (pic à 5,4 en 1954), puis stable entre 2,5 et 3 depuis les années 1960</td></tr><tr><td>Buts du meilleur buteur dans le temps</td><td>Les records individuels culminent dans les années 1950 ; les meilleurs buteurs récents marquent 5 à 8 buts</td></tr><tr><td>Affluence totale par édition</td><td>Les éditions récentes dépassent 3 millions de spectateurs, avec un record de 3,5 millions en 1994 (États-Unis)</td></tr><tr><td>Affluence moyenne par match</td><td>Pic à environ 68 000 spectateurs par match en 1994</td></tr></tbody></table></div><figure><img src="../images/coupe-du-monde-2.png" alt="Graphiques des tendances dans le temps du tableau de bord Grafana" loading="lazy"><figcaption>Les tendances dans le temps : buts par match, records des meilleurs buteurs et affluence.</figcaption></figure></section><section id="suite"><h2>Limites et prochaines étapes</h2><ul><li>Le tableau de bord mélange des indicateurs fixes (toutes les éditions) et des indicateurs qui dépendent du filtre par édition : les séparer plus clairement le rendrait plus lisible.</li><li>Les chiffres d'affluence dépendent du jeu de données source et peuvent différer des chiffres officiels de la FIFA.</li><li>Le flux Dataiku et l'instance Grafana étaient hébergés dans l'environnement de l'université et ne sont pas dans le dépôt.</li><li>Prochaine étape : construire un jeu de données sur les changements de règles (hors-jeu, nombre d'équipes, prolongations) pour mesurer leur effet sur les buts et les résultats.</li></ul></section></article>
+</div>
+
+<div class="wrap next"><a href="tgv.html"><span>Projet précédent</span>Ponctualité des TGV</a><a href="carburants.html" style="text-align:right"><span>Projet suivant</span>Prix des carburants en France</a></div>
+
+<footer>
+  <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

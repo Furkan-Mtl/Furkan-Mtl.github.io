@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance commerciale | Furkan Mutlu</title>
+<meta name="description" content="Tableau de bord Power BI de performance commerciale : chiffre d'affaires, objectifs, taux d'atteinte par équipe et calcul des primes en DAX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">Furkan Mutlu</a>
+    <div class="right">
+      <ul>
+        <li><a href="../#projets">Projets</a></li>
+        <li><a href="../#competences">Compétences</a></li>
+        <li><a href="../#parcours">Parcours</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+      <button class="theme" id="theme" type="button" aria-label="Changer le thème clair ou sombre" title="Mode nuit">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap p-hero">
+  <a class="crumb" href="../#projets">&larr; Tous les projets</a>
+  <div class="meta">BI et analyse, projet personnel, 2026</div>
+  <h1>Tableau de bord de performance commerciale</h1>
+  <p class="lead">Un tableau de bord Power BI pour piloter l'activité d'une entreprise de vente directe : chiffre d'affaires comparé aux objectifs, taux d'atteinte par équipe et par vendeur, et primes qui en découlent.</p>
+  <div class="stack"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Modèle en étoile</span><span>Python</span></div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Furkan-Mtl/sales-performance-dashboard" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Voir le code sur GitHub</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts"><div class="fact"><b>1 258 500 €</b><span>CA validé</span></div><div class="fact"><b>101,6 %</b><span>taux d'atteinte</span></div><div class="fact"><b>55 930 €</b><span>primes calculées</span></div><div class="fact"><b>13 296</b><span>ventes</span></div><div class="fact"><b>40</b><span>vendeurs, 5 équipes</span></div></div>
+  <figure class="p-shot"><img src="../images/performance-full.png" alt="Tableau de bord Power BI de performance commerciale"><figcaption>Vue d'ensemble : indicateurs, CA comparé à l'objectif mois par mois et taux d'atteinte par équipe avec la ligne des 100 %.</figcaption></figure>
+</div>
+
+<div class="wrap p-body">
+  <aside class="toc"><p>Sur cette page</p><ol><li><a href="#questions">Les questions métier</a></li><li><a href="#donnees">Les données</a></li><li><a href="#modele">Le modèle de données</a></li><li><a href="#dax">Les mesures DAX</a></li><li><a href="#resultats">Les résultats</a></li><li><a href="#suite">Prochaines étapes</a></li></ol></aside>
+  <article class="prose"><section id="questions"><h2>Les questions métier</h2><ul><li>L'équipe commerciale atteint-elle ses objectifs de chiffre d'affaires, mois par mois ?</li><li>Quelles équipes sont en retard sur leurs objectifs, et de combien ?</li><li>Combien faudra-t-il verser en primes, selon le taux d'atteinte de chaque vendeur ?</li></ul><p class="note">Les données sont <strong>synthétiques</strong> : je les ai générées avec un script Python pour ressembler à l'activité d'une vraie entreprise de vente directe (offres télécom et énergie), sans utiliser de données confidentielles.</p></section><section id="donnees"><h2>Les données</h2><div class="tbl"><table><thead><tr><th>Fichier</th><th>Contenu</th><th>Lignes</th></tr></thead><tbody><tr><td><code>ventes.csv</code></td><td>Une ligne par vente : date, vendeur, offre, type de client, statut (validée ou annulée), CA</td><td>13 296</td></tr><tr><td><code>vendeurs.csv</code></td><td>40 vendeurs : équipe, manager, niveau, date d'entrée</td><td>40</td></tr><tr><td><code>objectifs.csv</code></td><td>Objectif de CA mensuel par vendeur</td><td>394</td></tr><tr><td><code>offres.csv</code></td><td>5 offres (fibre, mobile, box pro, électricité, gaz) et leur CA unitaire</td><td>5</td></tr><tr><td><code>paliers_primes.csv</code></td><td>Règle des primes selon le taux d'atteinte</td><td>4</td></tr></tbody></table></div><ul><li>Le script <code>generate_data.py</code> reconstruit ces fichiers avec une graine aléatoire fixe : les résultats sont reproductibles.</li><li>Les objectifs ne commencent qu'à la date d'entrée de chaque vendeur, comme dans une vraie équipe.</li><li>Environ 8 % des ventes sont annulées, et l'activité baisse en juillet et août pour refléter les vacances.</li></ul></section><section id="modele"><h2>Le modèle de données</h2><p>Un <strong>modèle en étoile</strong> dans Power BI, avec deux tables de faits qui partagent les mêmes dimensions :</p><ul><li>tables de faits : <code>ventes</code> et <code>objectifs</code> ;</li><li>dimensions : <code>vendeurs</code>, <code>offres</code> et une table <code>Calendrier</code> créée en DAX et marquée comme table de dates.</li></ul><p>Les fichiers sont importés avec Power Query (séparateur point-virgule, encodage UTF-8, types de colonnes vérifiés).</p></section><section id="dax"><h2>Les mesures DAX</h2><pre><code>CA validé =
+CALCULATE ( SUM ( ventes[ca] ), ventes[statut] = "Validée" )
+
+Objectif = SUM ( objectifs[objectif_ca] )
+
+Taux d'atteinte = DIVIDE ( [CA validé], [Objectif] )</code></pre><h3>Le calcul des primes</h3><p>La prime est calculée <strong>vendeur par vendeur et mois par mois</strong>, puis additionnée. Si on calculait le taux sur toute la période, un bon mois compenserait un mauvais et le total serait faux. C'est ainsi que fonctionne en général la rémunération variable.</p><pre><code>Prime =
+SUMX (
+    CROSSJOIN ( VALUES ( vendeurs[id_vendeur] ), VALUES ( Calendrier[Mois] ) ),
+    VAR Taux = [Taux d'atteinte]
+    VAR TauxPrime =
+        SWITCH ( TRUE (),
+            ISBLANK ( Taux ), 0,
+            Taux &lt; 0.8, 0,
+            Taux &lt; 1, 0.03,
+            Taux &lt; 1.2, 0.05,
+            0.07 )
+    RETURN [CA validé] * TauxPrime
+)</code></pre><div class="tbl"><table><thead><tr><th>Taux d'atteinte du mois</th><th>Prime (en % du CA validé)</th></tr></thead><tbody><tr><td>Moins de 80 %</td><td>0 %</td></tr><tr><td>De 80 % à 100 %</td><td>3 %</td></tr><tr><td>De 100 % à 120 %</td><td>5 %</td></tr><tr><td>120 % et plus</td><td>7 %</td></tr></tbody></table></div><p>Les cartes utilisent <code>FORMAT ( [CA validé], "#,##0 €", "fr-FR" )</code> pour afficher les montants avec les séparateurs français.</p></section><section id="resultats"><h2>Les résultats</h2><div class="tbl"><table><thead><tr><th>Indicateur</th><th>Valeur</th></tr></thead><tbody><tr><td>CA validé (janvier à octobre 2026)</td><td>1 258 500 €</td></tr><tr><td>Objectif de CA</td><td>1 238 340 €</td></tr><tr><td>Taux d'atteinte</td><td>101,6 %</td></tr><tr><td>Total des primes</td><td>55 930 €</td></tr></tbody></table></div><ul><li>Le CA passe <strong>sous l'objectif en juillet et en août</strong> (vacances d'été), puis repart dès septembre.</li><li><strong>Paris Nord (95,5 %)</strong> et <strong>Hauts-de-Seine (90,0 %)</strong> sont sous l'objectif, alors que Seine-Saint-Denis est en tête avec 109,6 %, devant Val-de-Marne (108,2 %) et Paris Sud (102,2 %).</li><li>Sur la période, on compte 89 cas où un vendeur est sous 80 % de son objectif sur un mois : autant de mois sans prime, qu'un manager voudrait suivre de près.</li></ul></section><section id="suite"><h2>Prochaines étapes</h2><ul><li>Des couleurs conditionnelles : vert au-dessus de l'objectif, orange en dessous.</li><li>Des filtres par mois et par équipe.</li><li>Une page vendeurs avec les primes individuelles et une carte de chaleur du taux d'atteinte mois par mois.</li></ul></section></article>
+</div>
+
+<div class="wrap next"><a href="carburants.html"><span>Projet précédent</span>Prix des carburants en France</a><a href="tgv.html" style="text-align:right"><span>Projet suivant</span>Ponctualité des TGV</a></div>
+
+<footer>
+  <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prix des carburants en France | Furkan Mutlu</title>
+<meta name="description" content="Pipeline de données de bout en bout : collecte quotidienne des prix des carburants, PostgreSQL, dbt, FastAPI, Docker, GitHub Actions et Power BI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">Furkan Mutlu</a>
+    <div class="right">
+      <ul>
+        <li><a href="../#projets">Projets</a></li>
+        <li><a href="../#competences">Compétences</a></li>
+        <li><a href="../#parcours">Parcours</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+      <button class="theme" id="theme" type="button" aria-label="Changer le thème clair ou sombre" title="Mode nuit">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap p-hero">
+  <a class="crumb" href="../#projets">&larr; Tous les projets</a>
+  <div class="meta">Data engineering, projet personnel, 2026</div>
+  <h1>Prix des carburants en France, de l'API au tableau de bord</h1>
+  <p class="lead">Un pipeline de données complet qui collecte chaque jour le prix des carburants dans toutes les stations de France, les stocke dans PostgreSQL, les transforme et les teste avec dbt, puis les rend utiles avec un tableau de bord Power BI de 3 pages et une API REST.</p>
+  <div class="stack"><span>Python</span><span>Pandas</span><span>PostgreSQL</span><span>SQL</span><span>dbt</span><span>FastAPI</span><span>pytest</span><span>Docker</span><span>GitHub Actions</span><span>Power BI</span></div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Furkan-Mtl/fuel-prices-france" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Voir le code sur GitHub</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts"><div class="fact"><b>9 800</b><span>stations suivies</span></div><div class="fact"><b>31 000</b><span>prix par collecte</span></div><div class="fact"><b>1,1 million</b><span>prix dans l'historique</span></div><div class="fact"><b>18</b><span>tests de données dbt</span></div><div class="fact"><b>6</b><span>tests pytest</span></div></div>
+  <figure class="p-shot"><img src="../images/carburants.png" alt="Page d'accueil du tableau de bord Power BI des prix des carburants"><figcaption>Page Vue d'ensemble : indicateurs, écart de chaque région à la médiane nationale et carte des prix de toutes les stations.</figcaption></figure>
+</div>
+
+<div class="wrap p-body">
+  <aside class="toc"><p>Sur cette page</p><ol><li><a href="#questions">Les questions métier</a></li><li><a href="#architecture">L'architecture</a></li><li><a href="#collecte">Collecte et stockage</a></li><li><a href="#dbt">Transformations et tests avec dbt</a></li><li><a href="#powerbi">Le tableau de bord Power BI</a></li><li><a href="#api">L'API REST avec FastAPI</a></li><li><a href="#industrialisation">Docker, tests et intégration continue</a></li><li><a href="#resultats">Ce que montrent les données</a></li><li><a href="#qualite">Qualité des données</a></li><li><a href="#suite">Limites et prochaines étapes</a></li></ol></aside>
+  <article class="prose"><section id="questions"><h2>Les questions métier</h2><ul><li>Combien coûte chaque carburant aujourd'hui en France, et comment les régions se situent-elles par rapport à la médiane nationale ?</li><li>Où sont les stations les moins chères dans une région donnée ?</li><li>Les données sont-elles fiables : combien de prix sont périmés, et la collecte tourne-t-elle bien tous les jours ?</li></ul><p>La source est le jeu de données ouvert <a href="https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/" target="_blank" rel="noopener">Prix des carburants en France, flux instantané v2</a> du ministère de l'Économie (Licence Ouverte).</p></section><section id="architecture"><h2>L'architecture</h2><p>L'API publique ne donne que les prix <strong>du moment</strong>. Pour construire un historique, il faut donc la collecter tous les jours et garder chaque collecte.</p><pre><code>API open data (data.economie.gouv.fr)
+        |  chaque jour à 9 h (Planificateur de tâches Windows)
+        v
+collecte.py : format long + contrôles qualité  -->  data/raw/*.csv
+        |
+        v
+chargement.py : chargement idempotent (ON CONFLICT)  -->  PostgreSQL
+                                                        stations
+                                                        prix (historique)
+                                                        v_prix_actuels (vue)
+        |
+        +--> dbt : vues staging, tables marts testées
+        +--> Power BI : modèle en étoile, mesures DAX, 3 pages
+        +--> api.py : API REST (FastAPI) sur les prix actuels</code></pre></section><section id="collecte"><h2>Collecte et stockage</h2><h3>Collecte en Python (Requests, Pandas)</h3><ul><li>Le script appelle l'API et remet les données au <strong>format long</strong> : une ligne par station et par carburant, soit environ 9 800 stations et 31 000 prix par collecte.</li><li>Des <strong>contrôles qualité</strong> tournent avant l'enregistrement : prix non numériques, prix hors de la plage 0,50 € à 4 € et doublons sont comptés, puis retirés.</li><li>Un notebook d'exploration de l'API a servi à comprendre la structure des données avant d'écrire le script.</li></ul><h3>Stockage dans PostgreSQL</h3><ul><li>Deux tables, <code>stations</code> et <code>prix</code>, avec une clé primaire composée <code>(id_station, carburant, date_collecte)</code>.</li><li>Le chargement est <strong>idempotent</strong> : lancer le pipeline deux fois ne crée jamais de doublons, grâce à <code>ON CONFLICT DO NOTHING</code> et <code>DO UPDATE</code>.</li><li>Les lignes partent par lots de 10 000, chacun validé séparément : tout l'historique (plus de 1,1 million de prix) se charge sans que la connexion expire.</li><li>La vue <code>v_prix_actuels</code> ne garde que la dernière collecte et exclut les prix qui n'ont pas été mis à jour depuis plus de 7 jours.</li><li>Les identifiants de connexion sont dans un fichier <code>.env</code>, jamais envoyé sur GitHub.</li></ul><h3>Analyses SQL</h3><p>Le fichier <code>sql/03_analyses.sql</code> répond aux questions directement en SQL : prix moyen et médian par carburant, prix du gazole par région, stations les moins chères, écarts entre régions, station la moins chère de chaque région avec <code>ROW_NUMBER</code>, part des prix périmés avec <code>FILTER</code>. Les requêtes utilisent des CTE et des fonctions de fenêtrage.</p><pre><code>-- La médiane résiste mieux que la moyenne aux stations très chères
+-- (autoroutes) ou très bon marché (grandes surfaces).
+SELECT
+    carburant,
+    COUNT(*)            AS nb_stations,
+    ROUND(AVG(prix), 3) AS prix_moyen,
+    ROUND((PERCENTILE_CONT(0.5) WITHIN GROUP (ORDER BY prix))::numeric, 3)
+                        AS prix_median
+FROM v_prix_actuels
+GROUP BY carburant
+ORDER BY nb_stations DESC;</code></pre></section><section id="dbt"><h2>Transformations et tests avec dbt</h2><ul><li>Des modèles <strong>staging</strong> nettoient et typent les tables brutes (<code>stg_stations</code>, <code>stg_prix</code>) et signalent les prix périmés.</li><li>Des tables <strong>marts</strong> prêtes pour l'analyse : <code>fct_prix_actuels</code> (prix actuels), <code>mart_ecart_region</code> (médiane de chaque région comparée à la médiane nationale, en centimes) et <code>mart_qualite_collecte</code> (nombre de prix et part de prix périmés par jour de collecte et par carburant).</li><li><strong>18 tests de données</strong> : clés uniques et non nulles, valeurs de carburant autorisées, chaque prix rattaché à une station connue, prix entre 0,50 € et 4 €, un seul prix actuel par station et par carburant, et un test qui vérifie que dbt et la vue de l'API donnent le même nombre de prix.</li><li>Un contrôle de <strong>fraîcheur</strong> de la source : un avertissement si aucune collecte n'est arrivée depuis plus de 26 heures.</li><li>Les seuils (7 jours, 0,50 € à 4 €) sont des variables dbt, définies une seule fois dans <code>dbt_project.yml</code>.</li></ul></section><section id="powerbi"><h2>Le tableau de bord Power BI</h2><ul><li>Un <strong>modèle en étoile</strong> : la table de faits <code>Prix</code>, et les dimensions <code>Stations</code> et <code>Calendrier</code>.</li><li>Des mesures DAX avec variables : dernière collecte, médiane actuelle, écart à la médiane nationale, part des prix périmés.</li><li>Une échelle de couleurs de la carte basée sur les quintiles de prix, calculés en DAX avec <code>PERCENTILEX.INC</code>, pour que les valeurs extrêmes n'écrasent pas l'échelle.</li></ul><div class="tbl"><table><thead><tr><th>Page</th><th>Contenu</th></tr></thead><tbody><tr><td>Vue d'ensemble</td><td>Indicateurs, écart de chaque région à la médiane nationale, carte des prix de toutes les stations</td></tr><tr><td>Comparaison régionale</td><td>Matrice région × carburant colorée selon l'écart à la médiane nationale, stations les moins chères par région</td></tr><tr><td>Qualité des données</td><td>Part des prix périmés par carburant, nombre de collectes par jour, liste des contrôles qualité</td></tr></tbody></table></div><figure><img src="../images/carburants-regions.png" alt="Page de comparaison régionale du tableau de bord" loading="lazy"><figcaption>Page Comparaison régionale.</figcaption></figure></section><section id="api"><h2>L'API REST avec FastAPI</h2><ul><li>L'API lit la vue <code>v_prix_actuels</code> : l'API et le tableau de bord appliquent donc la même règle de « prix actuel ».</li><li>Les paramètres sont validés par FastAPI (un carburant inconnu renvoie une erreur 422) et les requêtes SQL sont paramétrées pour empêcher les injections SQL.</li><li>La documentation interactive est générée automatiquement sur <code>/docs</code>.</li></ul><div class="tbl"><table><thead><tr><th>Point d'accès</th><th>Ce qu'il renvoie</th></tr></thead><tbody><tr><td><code>GET /</code></td><td>État de l'API et date de la dernière collecte</td></tr><tr><td><code>GET /stations/{id}/prix</code></td><td>Prix actuels d'une station (erreur 404 si elle est inconnue)</td></tr><tr><td><code>GET /prix/moins-chers</code></td><td>Stations les moins chères en France ou dans une région</td></tr><tr><td><code>GET /regions</code></td><td>Prix médian par région et écart à la médiane nationale, en centimes</td></tr></tbody></table></div></section><section id="industrialisation"><h2>Docker, tests et intégration continue</h2><h3>Conteneurisation avec Docker</h3><ul><li>Un <code>Dockerfile</code> (Python 3.12 slim) regroupe le pipeline, le projet dbt et l'API dans une seule image.</li><li>Le fichier <code>docker-compose.yml</code> lance trois services : PostgreSQL 16 (schéma créé automatiquement au premier démarrage, avec un contrôle de santé), l'API et le pipeline, lancé à la demande.</li><li>Tout le projet tourne avec trois commandes, sans installer Python ni PostgreSQL sur sa machine.</li></ul><pre><code>docker compose up -d db
+docker compose run --rm pipeline   # collecte, chargement, dbt build
+docker compose up -d api           # puis http://localhost:8000/docs</code></pre><h3>Tests et intégration continue</h3><ul><li><strong>6 tests automatisés avec pytest</strong> : passage au format long, retrait des prix hors plage et des doublons, comportement quand l'API ne renvoie rien, validation des paramètres de l'API.</li><li>Un deuxième job lance une base PostgreSQL temporaire, charge un petit jeu de données de test et exécute <code>dbt build</code> (modèles et tests de données).</li><li><strong>GitHub Actions</strong> lance ces tests à chaque push, et un badge sur le dépôt affiche le dernier résultat.</li></ul></section><section id="resultats"><h2>Ce que montrent les données</h2><p class="note">Photographie du 15 octobre 2026.</p><ul><li><strong>Résultats vérifiés avec les chiffres officiels</strong> : pendant le développement, ma médiane nationale du gazole correspondait à la médiane publiée officiellement, et les autres carburants étaient à environ 1 centime près.</li><li><strong>Le Grand Est est la région la plus chère</strong> pour le gazole (5,1 centimes au-dessus de la médiane nationale), tandis que la <strong>Bretagne et les Pays de la Loire sont les moins chères</strong> en métropole (environ 2,5 centimes en dessous).</li><li><strong>La Corse semble bon marché pour le gazole, mais ce n'est pas fiable</strong> : très peu de stations corses ont un prix à jour.</li><li><strong>Les prix se regroupent sur des valeurs rondes</strong> : beaucoup de stations d'une même région vendent le gazole à exactement 2,250 €, sans doute parce que les stations d'une même enseigne partagent un prix.</li><li><strong>La fraîcheur des données varie beaucoup selon le carburant</strong> : 39 % des prix du GPLc et 38 % des prix du SP95 ont plus de 7 jours, contre 18 % pour le SP95-E10.</li></ul></section><section id="qualite"><h2>Qualité des données</h2><div class="tbl"><table><thead><tr><th>Problème repéré</th><th>Traitement</th></tr></thead><tbody><tr><td>Prix qui ne sont plus mis à jour depuis des semaines</td><td>Exclus de l'analyse au-delà de 7 jours, et mesurés par carburant</td></tr><tr><td>Prix hors de la plage normale</td><td>Prix en dehors de 0,50 € à 4 € rejetés dès la collecte</td></tr><tr><td>Coordonnées GPS multipliées par 100 000 dans la source</td><td>Divisées par 100 000 dans Power Query</td></tr><tr><td>Environ 400 stations sans aucun prix</td><td>Gardées dans <code>stations</code>, absentes de <code>prix</code></td></tr><tr><td>4 stations sans région</td><td>Filtrées des vues régionales</td></tr><tr><td>Plusieurs collectes le même jour (lancements manuels)</td><td>Repérées avec un graphique des collectes par jour ; l'analyse utilise la dernière collecte</td></tr></tbody></table></div><figure><img src="../images/carburants-qualite.png" alt="Page qualité des données du tableau de bord" loading="lazy"><figcaption>Page Qualité des données.</figcaption></figure></section><section id="suite"><h2>Limites et prochaines étapes</h2><ul><li>L'historique commence en octobre 2026 : les évolutions dans le temps ne sont pas encore significatives, mais la collecte quotidienne continue de le construire.</li><li>La collecte tourne sur un ordinateur personnel : un jour manqué laisse un trou, visible sur la page qualité. La passer sur un planificateur dans le cloud réglerait ce problème.</li><li>Prochaines étapes : l'évolution des prix par carburant, une comparaison par enseigne et la mise en ligne de l'API.</li></ul></section></article>
+</div>
+
+<div class="wrap next"><a href="coupe-du-monde.html"><span>Projet précédent</span>Coupe du monde de football</a><a href="performance.html" style="text-align:right"><span>Projet suivant</span>Performance commerciale</a></div>
+
+<footer>
+  <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
+</footer>
+<script src="../theme.js"></script>
+</body>
+</html>
