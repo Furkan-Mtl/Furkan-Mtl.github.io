@@ -249,3 +249,4 @@ figcaption{font-size:14px;color:var(--muted);margin-top:10px}
 .lb-close{position:absolute;top:12px;right:16px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:28px;line-height:1;cursor:pointer}
 .lb-close:hover{background:rgba(255,255,255,.28)}
 .lb-close:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.hero h1{text-wrap:balance;max-width:21ch;font-size:clamp(28px,3.6vw,42px)}
