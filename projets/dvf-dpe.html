@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prix des maisons et DPE dans l'Oise | Furkan Mutlu</title>
+<meta name="description" content="Croisement des ventes immobilières DVF et des DPE de l'ADEME dans l'Oise : jointure spatiale, PostgreSQL, SQL, régression, modèle de prédiction et tableau de bord Tableau.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Prix des maisons et DPE dans l'Oise | Furkan Mutlu">
+<meta property="og:description" content="Croisement des ventes immobilières DVF et des DPE de l'ADEME dans l'Oise : jointure spatiale, PostgreSQL, SQL, régression, modèle de prédiction et tableau de bord Tableau.">
+<meta property="og:url" content="https://furkanmutlu.dev/projets/dvf-dpe.html">
+<meta property="og:image" content="https://furkanmutlu.dev/images/dvf-dpe.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=5">
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="../">Furkan Mutlu</a>
+    <div class="right">
+      <ul>
+        <li><a href="../#projets">Projets</a></li>
+        <li><a href="../#competences">Compétences</a></li>
+        <li><a href="../#parcours">Parcours</a></li>
+        <li><a href="../#contact">Contact</a></li>
+      </ul>
+      <button class="theme" id="theme" type="button" aria-label="Changer le thème clair ou sombre" title="Mode nuit">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<header class="wrap p-hero">
+  <a class="crumb" href="../#projets">&larr; Tous les projets</a>
+  <div class="meta">Analyse de données et statistiques, projet personnel, 2026</div>
+  <h1>Combien coûte une passoire énergétique ? Prix des maisons et DPE dans l'Oise</h1>
+  <p class="lead">Un projet qui croise 28&nbsp;933 ventes de maisons (DVF) et les diagnostics de performance énergétique de l'ADEME, pour mesurer l'effet de l'étiquette énergie sur le prix, une fois écartés l'âge, la surface, la commune et l'année de vente.</p>
+  <div class="stack"><span>Python</span><span>Pandas</span><span>scikit-learn</span><span>statsmodels</span><span>PostgreSQL</span><span>SQL</span><span>SQLAlchemy</span><span>Tableau</span></div>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/Furkan-Mtl/dvf-dpe-oise" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.2-1.2 3.2-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>Voir le code sur GitHub</a><a class="btn" href="https://public.tableau.com/app/profile/furkan.mutlu/viz/PrixdesmaisonsetDPEdanslOise/Tableaudebord" target="_blank" rel="noopener">Ouvrir le tableau de bord</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts"><div class="fact"><b>−11,6&nbsp;%</b><span>prix au m² d'une maison G par rapport à une D</span></div><div class="fact"><b>28&nbsp;933</b><span>ventes de maisons nettoyées</span></div><div class="fact"><b>11&nbsp;844</b><span>ventes reliées à un DPE</span></div><div class="fact"><b>19&nbsp;%</b><span>erreur du modèle, contre 23,8&nbsp;% pour la référence</span></div></div>
+  <figure class="p-shot"><img src="../images/dvf-dpe.png" alt="Tableau de bord Tableau : carte des prix par commune de l'Oise, prix par étiquette DPE et évolution du prix médian"><figcaption>Tableau de bord Tableau Public. Un clic sur une étiquette filtre la carte et la courbe.</figcaption></figure>
+</div>
+
+<div class="wrap p-body">
+  <aside class="toc"><p>Sur cette page</p><ol><li><a href="#question">La question</a></li><li><a href="#donnees">Les données</a></li><li><a href="#nettoyage">Le nettoyage</a></li><li><a href="#jointure">La jointure spatiale</a></li><li><a href="#base">La base PostgreSQL et les analyses SQL</a></li><li><a href="#regression">La régression : isoler l'effet du DPE</a></li><li><a href="#modele">Le modèle de prédiction</a></li><li><a href="#suite">Limites et prochaines étapes</a></li></ol></aside>
+  <article class="prose"><section id="question"><h2>La question</h2><p class="note">Une maison mal classée au DPE se vend-elle moins cher, à caractéristiques comparables ? Et de combien ?</p><p>La question est concrète : depuis 2025, les logements classés G ne peuvent plus être mis en location, puis ce sera le tour des F. Un propriétaire, un acheteur ou une banque a besoin de savoir ce que pèse l'étiquette dans le prix.</p></section><section id="donnees"><h2>Les données</h2><div class="tbl"><table><thead><tr><th>Source</th><th>Contenu</th><th>Volume</th></tr></thead><tbody><tr><td>DVF géolocalisé (DGFiP, Etalab)</td><td>Toutes les ventes immobilières de France, juillet 2021 à juin 2026</td><td>581 Mo, 20&nbsp;065&nbsp;182 lignes</td></tr><tr><td>DPE des logements existants (ADEME)</td><td>Diagnostics depuis juillet 2021, récupérés par l'API</td><td>158&nbsp;581 DPE dans l'Oise</td></tr><tr><td>france-geojson</td><td>Contours des communes de l'Oise</td><td>Pour la carte</td></tr></tbody></table></div><ul><li><strong>Extraction DVF</strong> : le fichier national est lu par blocs de 500&nbsp;000 lignes pour ne garder que l'Oise (199&nbsp;650 lignes), sans saturer la mémoire.</li><li><strong>Extraction DPE</strong> : appels paginés à l'API de l'ADEME, avec une nouvelle tentative en cas de limite de requêtes (erreur 429).</li></ul></section><section id="nettoyage"><h2>Le nettoyage</h2><p>Sur 30&nbsp;100 ventes simples d'une maison, 28&nbsp;933 sont gardées (96,1&nbsp;%) :</p><div class="tbl"><table><thead><tr><th>Règle</th><th>Ventes retirées</th></tr></thead><tbody><tr><td>Prix manquant</td><td>93</td></tr><tr><td>Coordonnées manquantes</td><td>351</td></tr><tr><td>Surface hors de 20 à 400 m²</td><td>50</td></tr><tr><td>Prix inférieur à 15&nbsp;000&nbsp;€</td><td>82</td></tr><tr><td>Prix au m² hors de 538 à 5&nbsp;500&nbsp;€ (1er et 99e centiles)</td><td>591</td></tr></tbody></table></div><p>L'écart-type du prix au m² passe de 3&nbsp;158&nbsp;€ à 876&nbsp;€, alors que la médiane reste stable à 2&nbsp;248&nbsp;€ : les règles retirent les anomalies sans déformer le marché.</p></section><section id="jointure"><h2>La jointure spatiale</h2><p>Une vente et un DPE n'ont aucun identifiant commun. Pour chaque vente, je cherche les DPE de maisons à moins de 50 m avec un <code>BallTree</code> de scikit-learn (distance haversine), puis je garde ceux qui respectent trois règles :</p><ul><li>même commune ;</li><li>DPE établi avant la vente ;</li><li>surface à 10&nbsp;% près.</li></ul><p>S'il reste plusieurs candidats, je prends le plus proche en surface, puis en distance. Les DPE remplacés par un plus récent sont exclus.</p><p><strong>Résultat : 11&nbsp;844 ventes reliées (40,9&nbsp;%)</strong>, avec une distance médiane de 18 m et un écart de surface médian de 3&nbsp;%. Les ventes reliées sont représentatives : prix médian de 2&nbsp;236&nbsp;€/m², contre 2&nbsp;261&nbsp;€/m² pour les autres.</p></section><section id="base"><h2>La base PostgreSQL et les analyses SQL</h2><ul><li><strong>Deux tables reliées</strong> : <code>ventes</code> (clé primaire) et <code>dpe</code> (clé étrangère vers <code>ventes</code>), chargées par un script Python avec SQLAlchemy. Une vue ajoute le prix au m² et l'année de vente.</li><li><strong>Mot de passe jamais écrit dans le code</strong> : lu dans une variable d'environnement, ou demandé à l'exécution.</li><li><strong>Quatre requêtes d'analyse</strong> avec CTE, fonctions de fenêtre (<code>LAG</code>, <code>RANK</code>), médianes et agrégats filtrés.</li></ul><ol><li><strong>Le prix médian culmine en 2022</strong> (2&nbsp;340&nbsp;€/m²), puis baisse de 3,8&nbsp;% en 2023 et de 2,7&nbsp;% en 2024 avec la hausse des taux. Il est aujourd'hui 6,5&nbsp;% sous le pic, et les volumes ont chuté de 26&nbsp;% entre 2022 et 2023.</li><li><strong>Les 10 communes les plus chères sont toutes au sud</strong>, près de Paris : Chantilly (3&nbsp;977&nbsp;€/m²), Lamorlaye, Gouvieux, Senlis.</li><li><strong>Commune par commune, la décote des passoires est trop bruitée</strong> : de −41&nbsp;% à +13&nbsp;% selon les communes, sur des échantillons de 15 ventes. C'est ce qui justifie la régression.</li></ol></section><section id="regression"><h2>La régression : isoler l'effet du DPE</h2><p>Les étiquettes ne se répartissent pas au hasard : une maison A date en médiane de 2016, une G de 1948, et les G sont plus petites et dans des communes moins chères. Comparer les prix bruts mélange donc l'effet du DPE avec ceux de l'âge, de la surface et de l'emplacement.</p><p>J'ai donc estimé une régression linéaire (statsmodels) du logarithme du prix au m² sur l'étiquette, la période de construction, la surface, l'année de vente et la commune, avec des erreurs standards regroupées par commune.</p><div class="tbl"><table><thead><tr><th>Étiquette</th><th>Écart brut</th><th>À caractéristiques égales</th><th>Intervalle à 95&nbsp;%</th></tr></thead><tbody><tr><td>A-B</td><td>+12,1&nbsp;% (A), +4,9&nbsp;% (B)</td><td>+4,4&nbsp;%</td><td>+1,4&nbsp;% à +7,5&nbsp;%</td></tr><tr><td>C</td><td>0,0&nbsp;%</td><td>+1,4&nbsp;%</td><td>−0,2&nbsp;% à +3,0&nbsp;%</td></tr><tr><td>D</td><td>référence</td><td>référence</td><td></td></tr><tr><td>E</td><td>−1,8&nbsp;%</td><td>−2,4&nbsp;%</td><td>−3,8&nbsp;% à −1,1&nbsp;%</td></tr><tr><td>F</td><td>−8,1&nbsp;%</td><td>−8,1&nbsp;%</td><td>−10,0&nbsp;% à −6,3&nbsp;%</td></tr><tr><td>G</td><td>−12,0&nbsp;%</td><td><strong>−11,6&nbsp;%</strong></td><td>−13,7&nbsp;% à −9,5&nbsp;%</td></tr></tbody></table></div><ul><li><strong>Le marché pénalise surtout les passoires</strong> : de B à E, les écarts sont faibles.</li><li><strong>La prime des maisons A venait surtout de leur âge</strong> : elle passe de +12&nbsp;% à +4,4&nbsp;%.</li><li><strong>Pour G, deux effets se compensent</strong> : l'âge et la commune gonflaient la décote, la petite surface la réduisait.</li></ul></section><section id="modele"><h2>Le modèle de prédiction</h2><p>Un gradient boosting (scikit-learn) estime le prix au m² d'une maison. Il est comparé à une référence simple, le prix médian de la commune, sur 20&nbsp;% des ventes mises de côté :</p><div class="tbl"><table><thead><tr><th>Méthode</th><th>Erreur moyenne</th><th>En&nbsp;%</th></tr></thead><tbody><tr><td>Référence : médiane de la commune</td><td>454&nbsp;€/m²</td><td>23,8&nbsp;%</td></tr><tr><td>Gradient boosting</td><td>362&nbsp;€/m²</td><td>19,0&nbsp;%</td></tr></tbody></table></div><p>Le modèle réduit l'erreur de 20&nbsp;%. Les variables les plus utiles sont l'emplacement et la surface ; le DPE vient ensuite, au niveau de la période de construction. Son effet est réel, mais faible à côté de l'écart de prix entre le nord et le sud du département.</p></section><section id="suite"><h2>Limites et prochaines étapes</h2><ul><li><strong>Association, pas causalité</strong> : une maison G est souvent une maison à rénover dans son ensemble. La décote mesure « DPE et état général ».</li><li><strong>59&nbsp;% des ventes n'ont pas de DPE relié</strong> : la base DPE ne démarre qu'en juillet 2021, et certaines adresses sont imprécises.</li><li><strong>Variables absentes</strong> : état du bien, exposition, rue. D'où un R² de 0,49 et une erreur de 19&nbsp;%.</li><li><strong>Prochaine étape</strong> : un simulateur pour un propriétaire. Il choisit sa commune, sa surface et son étiquette, et voit le gain de valeur estimé d'une rénovation, à comparer au coût des travaux.</li></ul></section></article>
+</div>
+
+<div class="wrap next"><a href="carburants.html"><span>Projet précédent</span>Prix des carburants en France</a><a href="performance.html" style="text-align:right"><span>Projet suivant</span>Performance commerciale</a></div>
+
+<footer>
+  <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
+</footer>
+<script src="../theme.js?v=5"></script>
+</body>
+</html>

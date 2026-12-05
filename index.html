@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -70,7 +70,7 @@
 
 <section id="projets">
   <div class="wrap">
-    <div class="sec-head"><h2>Projets</h2><p>Quatre projets complets, avec le code, les données et la démarche sur GitHub.</p></div>
+    <div class="sec-head"><h2>Projets</h2><p>Cinq projets complets, avec le code, les données et la démarche sur GitHub.</p></div>
 
     <article class="feature proj">
       <img class="shot" src="images/carburants.png" alt="Tableau de bord Power BI des prix des carburants en France">
@@ -89,6 +89,19 @@
     </article>
 
     <div class="duo">
+      <article class="proj">
+        <img class="shot" src="images/dvf-dpe.png" alt="Tableau de bord Tableau des prix des maisons et du DPE dans l'Oise">
+        <div class="meta">Analyse et statistiques, 2026</div>
+        <h3><a href="projets/dvf-dpe.html">Prix des maisons et DPE dans l'Oise</a></h3>
+        <p>Combien coûte une passoire énergétique ? 28&nbsp;933 ventes de maisons croisées avec les DPE de l'ADEME.</p>
+        <ul>
+          <li>Jointure spatiale de deux sources publiques : 11&nbsp;844 ventes reliées à un DPE</li>
+          <li>Base PostgreSQL et analyses SQL (CTE, fonctions de fenêtre)</li>
+          <li>Régression : une maison G se vend 11,6&nbsp;% moins cher qu'une D, à caractéristiques égales</li>
+        </ul>
+        <div class="stack"><span>Python</span><span>scikit-learn</span><span>statsmodels</span><span>PostgreSQL</span><span>Tableau</span></div>
+        <div class="links"><a class="more" href="projets/dvf-dpe.html">Lire le projet en détail</a><a class="gh" href="https://github.com/Furkan-Mtl/dvf-dpe-oise" target="_blank" rel="noopener">GitHub</a></div>
+      </article>
       <article class="proj">
         <img class="shot" src="images/performance.png" alt="Tableau de bord Power BI de performance commerciale">
         <div class="meta">BI et analyse, 2026</div>
@@ -139,7 +152,8 @@
       <div class="skill"><h3>Collecter<span class="hint">Récupérer la donnée</span></h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">API REST</span><span class="tag">SQL</span></div></div>
       <div class="skill"><h3>Stocker<span class="hint">Bases de données</span></h3><div class="tags"><span class="tag">PostgreSQL</span><span class="tag">SQL Server</span><span class="tag">MySQL</span><span class="tag">Modélisation en étoile</span></div></div>
       <div class="skill"><h3>Transformer et fiabiliser<span class="hint">Qualité des données</span></h3><div class="tags"><span class="tag">dbt</span><span class="tag">Tests automatisés</span><span class="tag">pytest</span><span class="tag">Dataiku</span></div></div>
-      <div class="skill"><h3>Restituer<span class="hint">Analyse et BI</span></h3><div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Excel avancé</span><span class="tag">KPI</span><span class="tag">Grafana</span><span class="tag">FastAPI</span><span class="tag">R</span></div></div>
+      <div class="skill"><h3>Analyser et modéliser<span class="hint">Statistiques et machine learning</span></h3><div class="tags"><span class="tag">Statistiques</span><span class="tag">Régression</span><span class="tag">scikit-learn</span><span class="tag">statsmodels</span><span class="tag">Jupyter</span></div></div>
+      <div class="skill"><h3>Restituer<span class="hint">Analyse et BI</span></h3><div class="tags"><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Excel avancé</span><span class="tag">KPI</span><span class="tag">Grafana</span><span class="tag">FastAPI</span><span class="tag">R</span></div></div>
       <div class="skill"><h3>Industrialiser<span class="hint">Mise en production</span></h3><div class="tags"><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Git</span><span class="tag">Linux</span><span class="tag">AWS Academy</span></div></div>
       <div class="skill"><h3>Développer<span class="hint">Et travailler en équipe</span></h3><div class="tags"><span class="tag">C#</span><span class="tag">TypeScript</span><span class="tag">Next.js</span><span class="tag">Scrum</span></div></div>
       <div class="skill"><h3>Langues<span class="hint">À l'écrit et à l'oral</span></h3><div class="tags"><span class="tag">Français, langue maternelle</span><span class="tag">Anglais C1</span><span class="tag">Espagnol B1</span></div></div>
@@ -200,6 +214,6 @@
   <div class="wrap"><span>Furkan Mutlu, 2026</span><a href="https://github.com/Furkan-Mtl" target="_blank" rel="noopener">github.com/Furkan-Mtl</a></div>
 </footer>
 
-<script src="theme.js?v=4"></script>
+<script src="theme.js?v=5"></script>
 </body>
 </html>
